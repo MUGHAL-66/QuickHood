@@ -1,0 +1,224 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #FDFDFD;
+  --foreground: #2C2C2C;
+  --card: #FDFDFD;
+  --card-foreground: #2C2C2C;
+  --popover: #FDFDFD;
+  --popover-foreground: #2C2C2C;
+  --primary: #FF5722;
+  --primary-foreground: #FDFDFD;
+  --secondary: #03A9F4;
+  --secondary-foreground: #FDFDFD;
+  --success: #8BC34A;
+  --success-foreground: #FDFDFD;
+  --muted: #F5F5F5;
+  --muted-foreground: #6B7280;
+  --accent: #8BC34A;
+  --accent-foreground: #FDFDFD;
+  --destructive: #EF4444;
+  --destructive-foreground: #FDFDFD;
+  --border: rgba(44, 44, 44, 0.1);
+  --input: transparent;
+  --input-background: #F9FAFB;
+  --switch-background: #E5E7EB;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --ring: #FF5722;
+  --chart-1: #FF5722;
+  --chart-2: #03A9F4;
+  --chart-3: #8BC34A;
+  --chart-4: #F59E0B;
+  --chart-5: #8B5CF6;
+  --radius: 0.75rem;
+  --sidebar: #FDFDFD;
+  --sidebar-foreground: #2C2C2C;
+  --sidebar-primary: #FF5722;
+  --sidebar-primary-foreground: #FDFDFD;
+  --sidebar-accent: #F9FAFB;
+  --sidebar-accent-foreground: #2C2C2C;
+  --sidebar-border: rgba(44, 44, 44, 0.1);
+  --sidebar-ring: #FF5722;
+  
+  /* QuickHood Brand Gradients */
+  --gradient-primary: linear-gradient(150deg, #FF5722 0%, #03A9F4 100%);
+  --gradient-hero: linear-gradient(135deg, #FF5722 0%, #FF7043 50%, #03A9F4 100%);
+  --gradient-card: linear-gradient(145deg, rgba(255, 87, 34, 0.05) 0%, rgba(3, 169, 244, 0.05) 100%);
+}
+
+.dark {
+  --background: #1A1A1A;
+  --foreground: #FDFDFD;
+  --card: #2C2C2C;
+  --card-foreground: #FDFDFD;
+  --popover: #2C2C2C;
+  --popover-foreground: #FDFDFD;
+  --primary: #FF5722;
+  --primary-foreground: #FDFDFD;
+  --secondary: #03A9F4;
+  --secondary-foreground: #FDFDFD;
+  --success: #8BC34A;
+  --success-foreground: #FDFDFD;
+  --muted: #374151;
+  --muted-foreground: #9CA3AF;
+  --accent: #8BC34A;
+  --accent-foreground: #FDFDFD;
+  --destructive: #EF4444;
+  --destructive-foreground: #FDFDFD;
+  --border: rgba(253, 253, 253, 0.1);
+  --input: #374151;
+  --input-background: #374151;
+  --ring: #FF5722;
+  --chart-1: #FF5722;
+  --chart-2: #03A9F4;
+  --chart-3: #8BC34A;
+  --chart-4: #F59E0B;
+  --chart-5: #8B5CF6;
+  --sidebar: #1A1A1A;
+  --sidebar-foreground: #FDFDFD;
+  --sidebar-primary: #FF5722;
+  --sidebar-primary-foreground: #FDFDFD;
+  --sidebar-accent: #374151;
+  --sidebar-accent-foreground: #FDFDFD;
+  --sidebar-border: rgba(253, 253, 253, 0.1);
+  --sidebar-ring: #FF5722;
+  
+  /* Dark mode gradients */
+  --gradient-primary: linear-gradient(150deg, #FF5722 0%, #03A9F4 100%);
+  --gradient-hero: linear-gradient(135deg, #FF5722 0%, #FF7043 50%, #03A9F4 100%);
+  --gradient-card: linear-gradient(145deg, rgba(255, 87, 34, 0.1) 0%, rgba(3, 169, 244, 0.1) 100%);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-4xl);
+      font-weight: var(--font-weight-extrabold);
+      line-height: 1.2;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    h2 {
+      font-size: var(--text-3xl);
+      font-weight: var(--font-weight-bold);
+      line-height: 1.25;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    h3 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-bold);
+      line-height: 1.3;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    h4 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.6;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    label {
+      font-size: var(--text-sm);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.4;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.4;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    
+    .font-display {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-weight: var(--font-weight-extrabold);
+    }
+    
+    .font-mono {
+      font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', monospace;
+      font-weight: 300;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
